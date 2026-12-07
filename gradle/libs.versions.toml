@@ -9,7 +9,7 @@ java = "17"
 
 # Checker Framework
 # Latest version -> https://mvnrepository.com/artifact/org.checkerframework/checker-qual
-checker-qual = "4.4.0"
+checker-qual = "4.5.0"
 
 # Apache Commons
 # Latest version -> https://mvnrepository.com/artifact/commons-cli/commons-cli
@@ -65,7 +65,7 @@ assertj = "3.27.7"
 
 # Latest version -> https://mvnrepository.com/artifact/org.mockito/mockito-core
 # Mockito 5 mocks final classes by default: the mockito-inline artifact is no longer needed
-mockito = "5.24.0"
+mockito = "5.25.0"
 
 # Used by the integration tests to inspect the PDF documents produced with PdfOptions
 # Latest version -> https://mvnrepository.com/artifact/org.apache.pdfbox/pdfbox
