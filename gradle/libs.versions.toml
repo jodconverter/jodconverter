@@ -74,7 +74,7 @@ pdfbox = "3.0.8"
 # We now have to use the wiremock standalone version since
 # spring boot provides jetty dependency
 # Latest version -> https://mvnrepository.com/artifact/org.wiremock/wiremock-standalone
-wiremock = "3.13.2"
+wiremock = "3.13.3"
 
 #
 # Plugins
@@ -108,7 +108,7 @@ maven-publish = "0.37.0"
 
 # OWASP Dependency Check plugin
 # Latest version -> https://plugins.gradle.org/plugin/org.owasp.dependencycheck
-dependency-check = "13.0.0"
+dependency-check = "13.1.0"
 
 [libraries]
 
