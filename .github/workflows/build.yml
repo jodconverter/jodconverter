@@ -73,7 +73,7 @@ jobs:
         # gradle/wrapper/gradle-wrapper.jar is the one binary of the repository, and it runs at
         # every build: its checksum must be one that Gradle published. A pull request that replaces
         # it with something else fails here, before the wrapper runs.
-        uses: gradle/actions/wrapper-validation@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/wrapper-validation@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       - name: ☕ Set up JDK 17
         # Runs Gradle. The code is compiled and tested on the Java version set in
@@ -84,7 +84,7 @@ jobs:
           distribution: 'temurin'
 
       - name: ⚙️ Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       # The timeout stops the job early when a download stalls, instead of hanging until the job
       # timeout: the Ubuntu mirror was seen to stop answering in the middle of the packages.
@@ -183,7 +183,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: 🛡️ Validate the Gradle wrapper
-        uses: gradle/actions/wrapper-validation@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/wrapper-validation@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       - name: ☕ Set up JDK 17
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
@@ -192,7 +192,7 @@ jobs:
           distribution: 'temurin'
 
       - name: ⚙️ Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
 
       - name: 📥 Install LibreOffice
         timeout-minutes: 10
